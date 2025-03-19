@@ -1,0 +1,76 @@
+*{
+    margin:0;
+}
+body{
+    background-color:  white;
+}
+
+.card{
+    display:inline-block;
+    background-color: rgb(205, 166, 166);
+    margin-left: 10px;
+    cursor: pointer;
+    border: 20px solid rgb(205, 166, 166);
+    border-radius: 20px;
+}
+.box{
+    display:inline-block;
+
+}
+
+.img{
+    height:300px;
+    width:auto;
+    border-radius: 20px;
+    position :relative;
+}
+.off{
+    font-size: 30px;
+    color: white;
+    background-color:rgba(rgb(216, 43, 43),green,blue,0.4);
+    position:absolute;
+}
+.Restaurant,.food,.location{
+    position:relative;
+    /* margin-top: 10px;
+    margin-bottom: 10px;
+*/
+}
+
+.Restaurant_name{
+     font-size: 20px;
+     font-weight: bold;
+}
+
+.rating {
+    background-color: green;
+    height:20px;
+    padding:3px;
+    position:absolute;
+    right:5px;
+    color:white;
+    border-radius: 5px;
+}
+
+
+.price{
+    position: absolute;
+    right:5px;
+}
+.Distance{
+    position:absolute;
+    right:5px;
+}
+.food,.place{
+    font-size:15px;
+    color:rgb(113, 108, 108);
+
+}
+
+.Distance{
+    font-size: 10px;
+    font-weight: bold;
+}
+.card :hover{
+    background-color: aqua;
+}

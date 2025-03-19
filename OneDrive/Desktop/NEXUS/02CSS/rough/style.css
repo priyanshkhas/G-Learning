@@ -1,0 +1,37 @@
+.box{
+    display: inline-block;
+}
+.card{
+    display: inline-block;
+    background-color: aqua;
+    border: 3px;
+    border-radius: 9px;
+    border-style: solid;
+    padding: 8px;
+}
+.card:hover{
+    background-color: bisque;
+}
+img{
+    height: 300px;
+    width: auto;
+    border: 3px;
+    border-radius: 10px;
+}
+.Restaurant{
+    position: relative;
+
+}
+.rating{
+    position: absolute;
+    right: 3px;
+    top: 10px;
+}
+ button {
+    background-color: green;
+    color: white;
+    height: fit-content;
+    border-radius: 4px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}

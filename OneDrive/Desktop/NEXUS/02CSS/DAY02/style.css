@@ -1,0 +1,26 @@
+h1{
+    color:rgba(59, 147, 18,0.4);
+    font-family : Arial, Helvetica, sans-serif;
+    font-size: 5em;
+    
+}
+/* change by rgb */
+/* 0-255 */
+
+h3{
+    color: #cb12af
+}
+/* change by rgb */
+/* 0-255 */
+/* hexadecimal ko use karna */
+/*  # tag use, 6 character (0-f) */
+
+h4{
+    color: hsla(205, 35%, 37%,0.7)
+}
+/* a means alpha which deals with the brightness of the word */
+
+/* body{
+    background-image: url(./car.jpeg);
+    background-size:cover;
+} */

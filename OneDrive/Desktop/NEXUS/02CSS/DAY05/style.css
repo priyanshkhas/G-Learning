@@ -1,0 +1,24 @@
+.first{
+    background-color: blue;
+    height: 20px;
+}
+
+.second{
+    display: inline;
+    background-color: aqua;
+    height:40px;
+    margin:40px;
+}
+
+span{
+    display:block;
+    background-color: blueviolet;
+    margin:30px;
+}
+
+/* Block element  */
+/* height width margin */
+
+/* inline element */
+/* height width nhi de sakte */
+/* margin sirf horizontal hi milega */

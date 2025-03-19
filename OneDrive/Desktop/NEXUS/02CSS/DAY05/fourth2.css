@@ -1,0 +1,24 @@
+.orange{
+    background-color: coral;
+    height: 100vh;
+    width:33%;
+    display: inline-block;
+}
+
+.green{
+    display: inline-block;
+    background-color:chartreuse;
+    height: 100vh;
+    width:33%;
+    
+}
+.white{
+    background-color:aliceblue;
+    height: 100vh;
+    width:33%;
+    display: inline-block;
+}
+
+*{
+    margin:0px;
+}

@@ -1,0 +1,31 @@
+.card{
+    width:30vw;
+    height:25vw;
+    background-color: aqua;
+    border:5px gold solid;
+    padding:1px;
+    margin:20px 20px 20px 200px;
+}
+
+h2{
+    color:blue;
+    text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+body{
+    background-color: antiquewhite;
+}
+
+.card :hover{
+    color:brown;
+    transform: scale(2);
+}
+

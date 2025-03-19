@@ -1,0 +1,1 @@
+fetch(`http://api.weatherapi.com/v1/current.json?key=bc5d66bd1de24296ad7120216251403&q=London&aqi=yes`);

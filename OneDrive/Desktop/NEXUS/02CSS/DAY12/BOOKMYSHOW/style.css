@@ -1,0 +1,15 @@
+*{
+    margin :0;
+    padding :0;
+}
+
+.logo{
+     dispaly : flex;
+     justify-content: space-between;
+     background-color: brown;
+     padding :1rem;
+}
+
+h1{
+    color:white
+} 

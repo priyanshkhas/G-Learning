@@ -1,0 +1,44 @@
+body{
+    background-color: blue;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.first{
+    height: 45vh;
+    width: 20vw;
+    background-color: azure;
+    display:inline-block;
+    margin-right: 10vw;
+    margin-bottom: 10vh;
+}
+
+.second{
+    height: 45vh;
+    width: 65vw;
+    background-color: azure;
+    display:inline-block;
+    margin-bottom: 10vh;
+}
+
+.third{
+    height: 45vh;
+    width: 21vw;
+    margin-right: 10vw;
+    background-color: azure;
+    display:inline-block;
+}
+
+.fourth{
+    height: 45vh;
+    width: 65vw;
+    background-color: azure;
+    display:inline-block;
+}
+
+*{
+    margin:0px;
+}

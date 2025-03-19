@@ -1,0 +1,37 @@
+.box{
+    display :inline-block;
+    height:150px;
+    width:150px;
+    
+}
+.container{
+    background-color: aqua;
+    margin-top:100px;
+    margin-left:100px;
+}
+
+.box1{
+    background-color: red;
+    position:relative;
+    z-index: 6;
+    left:250px;
+}
+
+/* Default Z-index hota hai har kisi ka auto  */
+
+.box2{
+    background-color: blue;
+    position:relative;
+    left:20px;
+    top:20px;
+    z-index: 20;
+}
+
+.box3{
+    background-color: green;
+    position:relative;
+    z-index: 4;
+}
+.box4{
+    background-color: orange;
+}

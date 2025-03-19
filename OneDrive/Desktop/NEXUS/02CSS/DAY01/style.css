@@ -1,0 +1,23 @@
+h1{
+    color: brown;
+    background-color: bisque;
+}
+ul{
+    color: blue;
+    background-color: rgb(216, 120, 120);
+}
+
+/* select by class name you need to apply (.) first */
+.first{
+    background-color: blue;
+}
+
+.second{
+    background-color: aquamarine;
+}
+
+/* select by  id */
+/* # ko use karna hai, then id name */
+#third{
+    color: blueviolet;
+}

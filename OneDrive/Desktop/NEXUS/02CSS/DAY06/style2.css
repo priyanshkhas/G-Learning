@@ -1,0 +1,36 @@
+.container{
+    background-color: pink;
+    margin-top: 50vh;
+    margin-left: 10px;
+    margin-right:10px;
+    position: relative;
+}
+
+.Box{
+    height:100px;
+    width:100px;
+}
+
+.Box1{
+    background-color: blue;
+    display:inline-block;
+}
+
+.Box2{
+    background-color: red;
+    display: inline-block;
+    position:absolute;
+    bottom:20px;
+    left:30px;
+    z-index: 1;
+}
+.Box3{
+    background-color: gold;
+    display: inline-block;
+    position:fixed;
+    top:20px;
+}
+.Box4{
+    background-color: green;
+    display: inline-block;
+}

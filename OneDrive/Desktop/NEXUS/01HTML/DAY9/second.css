@@ -1,0 +1,17 @@
+h1{
+    background-color: darkkhaki;
+    display:block;
+}
+
+header{
+    margin-left: 15%;
+
+}
+
+main{
+    padding:25vh;
+}
+
+*{
+    margin:0px;
+}

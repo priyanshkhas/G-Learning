@@ -1,0 +1,33 @@
+h1{
+    background-color: antiquewhite;
+    color: blueviolet;
+    background-color: rgb(214, 14, 37);
+}  
+/* Element tag */
+h1{
+    background-color: black;
+}
+/* Id
+#first_id{
+    background-color: blue;
+} */
+/* 
+class
+.first_class{
+    background-color: brown;
+} 
+
+/* Attribute selector */
+h1[draggable="true"]{
+    background-color: azure;
+}
+
+/* descendent */
+body h1{
+    background-color: aquamarine;
+}
+
+/* child */
+body > h1{
+    background-color: blueviolet;
+}

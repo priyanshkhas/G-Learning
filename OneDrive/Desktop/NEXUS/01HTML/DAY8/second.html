@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form>
+        <fieldset>
+            <legend>IIT JEE Registration Form</legend>
+        <label for="fname" >Full Name :</label>
+        <input type ="text" id="fname" name="fname" placeholder="Enter your name">
+        <br><br>
+        <label for="email" >Email :</label>
+        <input type="email" id="email" name="email" placeholder="Enter Email">
+        <br><br>
+        <label for="contact">Phone :</label>
+        <input type="tel" id="contact" name="phone">
+        <br><br>
+        <label for="pass">Password :</label>
+        <input type="password" id="pass" name="password">
+        <br><br>
+        </fieldset>
+      <br><br>
+    
+        <label>Gender :</label>
+        <input type="radio" id="male" value="male" name="gender">
+        <label for="male">Male :</label>
+        <input type="radio" id="female" value="female" name="gender">
+        <label for="female">Female :</label>
+        <input type="radio" id="other" value="others" name="gender">
+        <label for="other" >Others :</label>
+        <br><br>
+
+        <label for="dob">DOB</label>
+        <input type="date" id="dob" name="DOB" min="2020-10-10" max="2030-10-10">
+        <br><br>
+
+        <label for="school">School Name :</label>
+        <input type="text" id="school" name="school name">
+        <br><br>
+
+        <label >Board</label>
+        <select id="board" name="board">
+            <option value="" selected disabled>Select the Board</option>
+            <option  value="cbse">CBSE</option>
+            <option value="icse">ICSE</option>
+            <option  value="stateboard">State Board</option>
+        </select>
+        <br><br>
+
+        <label for="year">Year of Passing</label>
+        <input type="number" id="year" name="yearofpass"  min="2022" max="2024">
+        <br><br>
+
+        <label for="center">Exam Center :</label>
+        <select name="city" id="city">
+            <option  name="city" value="">Select the option</option>
+            <option name="city" value="Dehli">Dehli</option>
+            <option name="city" value="Bombay">Bombay</option>
+            <option name="city" value="Nagpur">Nagpur</option>
+            <option name="city"  value="Bangaluru">Bangaluru</option>
+        </select>
+        
+    
+        <br><br>
+        <button>Register</button>
+        
+    </form>
+</body>
+</html>
+
+<!-- http://127.0.0.1:5500/DAY8/second.html?fname=Priyansh+Khasdev&email=priyanshkhasdev%40gmail.com&phone=08839603653&password=ik3jro&gender=male&DOB=2024-07-17&school+name=ikpjojj0op&board=cbse&yearofpass=2022 -->

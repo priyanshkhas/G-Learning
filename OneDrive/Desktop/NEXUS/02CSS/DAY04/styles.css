@@ -1,0 +1,25 @@
+h2{
+    background-color: aqua;
+    border-width:2px;
+    border-style: solid;
+    border-color: rgb(255, 0, 47);
+    width: 300px;
+    height:300px;
+    margin-top: 20px;
+    margin-left: 33px;
+    box-sizing: border-box;
+}
+
+p{
+    background-color: fuchsia;
+    border-width:2px 20px;
+    border-color:blue;  
+    border-style: dashed;
+    padding: 10px;
+} 
+h4{
+    background-color: gold;
+    border-right-width: 10px;
+    border-left-width: 100px;
+    border-style:solid
+}
